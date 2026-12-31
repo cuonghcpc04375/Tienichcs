@@ -1,0 +1,8 @@
+{
+    "name": "Tienichcs",
+    "description": "Kho tiện ích mở rộng xem phim Tiếng Việt cho CloudStream",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/cuonghcpc04375/Tienichcs/builds/plugins.json"
+    ]
+}
