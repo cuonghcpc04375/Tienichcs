@@ -1,0 +1,26 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
+        "jarFileSize": 59175,
+        "fileHash": "sha256-c0bd1a5498b65c5f26d4b3895e67152d80e527879ff69b637192e3d8a1c7baf6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/cuonghcpc04375/Tienichcs",
+        "fileSize": 16606,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "cuonghcpc04375"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "TienichcsProvider",
+        "jarUrl": "https://raw.githubusercontent.com/cuonghcpc04375/Tienichcs/builds/TienichcsProvider.jar",
+        "description": "Ti\u1ec7n \u00edch m\u1edf r\u1ed9ng xem phim Ti\u1ebfng Vi\u1ec7t (Phim l\u1ebb & Phim b\u1ed9) cho CloudStream",
+        "url": "https://raw.githubusercontent.com/cuonghcpc04375/Tienichcs/builds/TienichcsProvider.cs3",
+        "name": "TienichcsProvider",
+        "jarHash": "sha256-af5f2db9a7d13e929f10db346b6efe5215dca68e773653d1c42b8c13214e5231"
+    }
+]
